@@ -65,5 +65,8 @@
     <files folder="language/gl-ES" target="language/gl-ES">
       <filename>gl-ES.files_attachments_gl_es_language_pack.sys.ini</filename>
     </files>
+    <files folder="pkg_attachments" target="administrator/language/gl-ES">
+      <filename>gl-ES.pkg_attachments.sys.ini</filename>
+    </files>
   </fileset>
 </extension>

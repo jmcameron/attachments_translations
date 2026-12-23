@@ -108,6 +108,9 @@
       <filename>es-ES.files_attachments_es_es_language_pack.sys.ini</filename>
     </files>
 
+    <files folder="pkg_attachments" target="administrator/language/es-ES">
+      <filename>es-ES.pkg_attachments.sys.ini</filename>
+    </files>
   </fileset>
 
   <updateservers>
