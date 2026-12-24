@@ -3,13 +3,13 @@
 	<update>
 		<name>Attachments</name>
 		<description>Attachments</description>
-		<element>pkg_attachments</element>
+		<element>attachments_es_es_language_pack</element>
 		<type>package</type>
 		<client>site</client>
-		<version>5.0.0</version>
+		<version>5.0.1</version>
 		<infourl title="Attachments">https://github.com/jmcameron/attachments_translations/</infourl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://github.com/jmcameron/attachments_translations/releases/download/Spanish-5.0.0/attachments-Spanish-es-ES-language-pack-5.0.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://github.com/jmcameron/attachments_translations/releases/download/Spanish-5.0.1/attachments-Spanish-es-ES-language-pack-5.0.1.zip</downloadurl>
 		</downloads>
 		<tags>
 			<tag>Stable</tag>
@@ -18,8 +18,8 @@
 		<maintainerurl>https://github.com/jmcameron/attachments_translations</maintainerurl>
 		<php_minimum>8.0</php_minimum>
 		<targetplatform name="joomla" version="(5\.[0123]|6\.[012])"/>
-		<sha256>E340BD6488E95EE43F7BA65595580022681AAF22890B3307CBC83508D05E72C2</sha256>
-		<sha384>1FE28E86014ECCF861D78D028BBBAC92FA402F66A17EF12235B754A9B4BA72D4B37A6D389CB3778F5AE666399AF49891</sha384>
-		<sha512>A4CD7B0BCB784877D120B001719C120FEEC0A6A6B0FF9ED9A886A872BEB72162292F84278E2D196565F95DA658D196F3316DAAD45B1F2A312F9631EF32C0775B</sha512>
+		<sha256>CFB90A2D036B4BCABB5E089F9FA270CC5A73503AC9FA19D7AF17FD0423EC607D</sha256>
+		<sha384>0EE2363312C7FAA9EAC9B882C091CD18D2F2C8DF398F2B3FF07096DC4230749F6155426D4319B85E24270715D6F00C21</sha384>
+		<sha512>77B3850C49264B560E7BC7B4A8500150F6E053220C6662B3963094E65556B6213D7BA230DD3080CDBE9BC6FC113166ABA7F190D61BAA2F1095BB09805B01818F</sha512>
 	</update>
 </updates>
