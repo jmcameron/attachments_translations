@@ -2,11 +2,12 @@ NAMES ?= Spanish-es-ES
 
 ZIPS = $(NAMES:=.zip)
 FIXSHA = $(NAMES:=.fixsha)
-VERSION ?= 5.0.0
+FIXVERSIONS = $(NAMES:=.fixversions)
+VERSION ?= 5.0.1
 
 ZIPIGNORES = -x "*.svn/*" -x ".svnignore" -x ".directory" -x "*.xcf" -x "*admin/help*" -x update_pkg.xml
 
-all: $(ZIPS) $(FIXSHA)
+all: $(ZIPS) $(FIXSHA) $(FIXVERSIONS)
 
 %.zip:
 	@echo "-------------------------------------------------------"
@@ -18,6 +19,12 @@ all: $(ZIPS) $(FIXSHA)
 %.fixsha:
 	@echo "Updating update xml files with checksums"
 	@(cd attachments-$*;../fixsha.sh ../attachments-$*-language-pack-${VERSION}.zip 'update_pkg.xml')
+
+
+%.fixversions:
+	@echo "Updating all install xml files to version $(VERSION)"
+	@(cd attachments-$*;find . -name '*.xml' -exec ../fixvd.sh {} $(VERSION) \;)
+
 
 purge:
 	@find . -name '*.bak' -exec rm {} \;
