@@ -3,8 +3,8 @@
 	<update>
 		<name>Attachments</name>
 		<description>Attachments</description>
-		<element>pkg_attachments</element>
-		<type>package</type>
+		<element>attachments_de_de_language_pack</element>
+		<type>file</type>
 		<client>site</client>
 		<version>4.2.4</version>
 		<infourl title="Attachments">https://github.com/jmcameron/attachments_translations/</infourl>

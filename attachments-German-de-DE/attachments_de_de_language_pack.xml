@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<extension version="2.5" type="file" method="upgrade">
+<extension type="file" version="4.0" method="upgrade">
   <name>attachments_de_de_language_pack</name>
   <version>4.2.4</version>
   <creationDate>2026-08-10</creationDate>
